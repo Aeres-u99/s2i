@@ -1,0 +1,49 @@
+[
+    {
+        "name": "House Chores",
+        "start_time": "06:30",
+        "end_time": "08:30",
+        "byday": "MO, TU, WE, TH, FR"
+    },
+    {
+        "name": "Deep Work",
+        "start_time": "09:30",
+        "end_time": "16:30",
+        "byday": "MO, TU, WE, TH, FR"
+    },
+    {
+        "name": "Gym",
+        "start_time": "17:30",
+        "end_time": "19:30",
+        "byday": "MO, TU, WE, TH, FR"
+    },
+    {
+        "name": "Sleep",
+        "start_time": "23:00",
+        "end_time": "06:00",
+        "byday": "MO, TU, WE, TH, FR"
+    },
+    {
+        "name": "Study / Practice",
+        "start_time": "21:00",
+        "end_time": "22:00",
+        "byday": "MO, TU, WE, TH, FR"
+    }, 
+    {
+        "name": "Study",
+        "start_time": "22:00",
+        "end_time": "23:00",
+        "byday": "MO, TU, WE, TH, FR"
+    }, 
+    {
+        "name": "Dedication Block",
+        "start_time": "10:00",
+        "end_time": "14:00",
+        "byday": "SA, SU"
+    },
+    {
+        "name": "Dedication Block",
+        "start_time": "19:00",
+        "end_time": "23:00",
+        "byday": "SA, SU"
+    }]
